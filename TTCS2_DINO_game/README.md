@@ -59,5 +59,6 @@ Các cổng video ở top-level là `vga_hsync`, `vga_vsync`, `vga_r[3:0]`, `vga
 
 ## Báo cáo
 
-- [Báo cáo đồ án Dino (PDF)](Bao_cao/BcaoDetaiGameDino.pdf)
+- [Báo cáo đồ án Dino — trang file trên GitHub](https://github.com/MQuang2k5KMA/TTCS2/blob/main/TTCS2_DINO_game/Bao_cao/BcaoDetaiGameDino.pdf)
+- [Tải trực tiếp báo cáo PDF](https://github.com/MQuang2k5KMA/TTCS2/raw/refs/heads/main/TTCS2_DINO_game/Bao_cao/BcaoDetaiGameDino.pdf)
 
